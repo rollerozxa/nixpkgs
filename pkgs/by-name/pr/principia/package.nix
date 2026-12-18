@@ -39,7 +39,7 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   cmakeFlags = [
-    # Remove when https://github.com/NixOS/nixpkgs/issues/144170 is fixed
+    # Remove when https://github.com/NixOS/nixpkgs/issues/144170 is fixedd
     (lib.cmakeFeature "CMAKE_INSTALL_BINDIR" "bin")
   ];
 
