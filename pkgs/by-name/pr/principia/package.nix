@@ -53,6 +53,6 @@ stdenv.mkDerivation (finalAttrs: {
     downloadPage = "https://principia-web.se/download";
     license = lib.licenses.bsd3;
     maintainers = [ lib.maintainers.fgaz ];
-    platforms = lib.platforms.linux;
+    platforms = lib.platforms.linux ++ lib.platforms.darwin;
   };
 })
